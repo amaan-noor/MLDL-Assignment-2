@@ -1,0 +1,39 @@
+Boston Housing Dataset
+Shape after preprocessing: (506, 14)
+Missing values:
+{'crim': 0, 'zn': 0, 'indus': 0, 'chas': 0, 'nox': 0, 'rm': 0, 'age': 0, 'dis': 0, 'rad': 0, 'tax': 0, 'ptratio': 0, 'b': 0, 'lstat': 0, 'medv': 0}
+
+Feature correlations with medv:
+lstat     -0.7377
+rm         0.6954
+ptratio   -0.5078
+indus     -0.4837
+tax       -0.4685
+nox       -0.4273
+crim      -0.3883
+rad       -0.3816
+age       -0.3770
+zn         0.3604
+b          0.3335
+dis        0.2499
+chas       0.1753
+Name: medv, dtype: float64
+
+Linear Regression Evaluation Metrics:
+MAE  : 3.1891
+MSE  : 24.2911
+RMSE : 4.9286
+R2   : 0.6688
+
+Sample Predictions:
+ Actual  Predicted
+   23.6      29.00
+   32.4      36.03
+   13.6      14.82
+   22.8      25.03
+   16.1      18.77
+   20.0      23.25
+   17.8      17.66
+   14.0      14.34
+   19.6      23.01
+   16.8      20.63

@@ -1,0 +1,13 @@
+Locally Weighted Regression (Diabetes BMI vs Target)
+Dataset shape: (442, 11)
+
+Predictions at selected normalized BMI points:
+tau = 0.03 | MSE =  3723.47 | Samples: 0.1 -> 93.97, 0.3 -> 137.65, 0.5 -> 183.62, 0.7 -> 242.86, 0.9 -> 270.82
+tau = 0.1  | MSE =  3842.89 | Samples: 0.1 -> 95.18, 0.3 -> 139.66, 0.5 -> 189.94, 0.7 -> 244.95, 0.9 -> 289.36
+tau = 0.3  | MSE =  3888.70 | Samples: 0.1 -> 91.31, 0.3 -> 140.46, 0.5 -> 190.57, 0.7 -> 240.69, 0.9 -> 290.75
+tau = 0.8  | MSE =  3890.30 | Samples: 0.1 -> 91.17, 0.3 -> 140.67, 0.5 -> 190.32, 0.7 -> 240.09, 0.9 -> 289.92
+
+Bandwidth (tau) Analysis:
+- Very small tau (e.g., 0.03) gives high weight only to immediate neighbors, producing a wiggly curve with lower training error (risk of overfitting).
+- Moderate tau (e.g., 0.1 - 0.3) captures smooth local trends while balancing bias and variance.
+- Large tau (e.g., 0.8) assigns broad weights across the dataset, smoothing the curve toward global linear regression (higher bias).

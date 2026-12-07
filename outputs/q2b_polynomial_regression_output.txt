@@ -1,0 +1,30 @@
+Auto MPG Dataset
+Initial shape: (398, 9)
+Missing values before handling:
+mpg             0
+cylinders       0
+displacement    0
+horsepower      6
+weight          0
+acceleration    0
+model_year      0
+origin          0
+name            0
+dtype: int64
+
+Multi-Feature Polynomial Regression Comparison:
+ Degree      MAE      MSE       R2
+      1 2.466781 9.440068 0.824425
+      2 1.922831 6.964236 0.870472
+      3 2.010018 8.933125 0.833853
+
+Sample Predictions:
+ Actual_MPG  Deg1_Pred  Deg2_Pred  Deg3_Pred
+       33.0      31.53      32.56      31.42
+       28.0      30.71      32.10      30.25
+       19.0      21.76      18.86      20.29
+       13.0      17.00      15.27      15.90
+       14.0      12.61      13.23      13.77
+       27.0      26.22      25.56      26.49
+       24.0      28.91      28.10      26.31
+       13.0       9.21      11.83      11.32

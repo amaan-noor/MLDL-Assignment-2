@@ -1,0 +1,31 @@
+Breast Cancer Dataset Exploration
+Dataset shape: (569, 30)
+Number of features: 30
+Target classes: ['malignant', 'benign']
+Class distribution:
+target
+benign       357
+malignant    212
+Name: count, dtype: int64
+
+Decision Tree Evaluation:
+Accuracy: 0.9386
+
+Confusion Matrix:
+[[39  3]
+ [ 4 68]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   malignant       0.91      0.93      0.92        42
+      benign       0.96      0.94      0.95        72
+
+    accuracy                           0.94       114
+   macro avg       0.93      0.94      0.93       114
+weighted avg       0.94      0.94      0.94       114
+
+New Sample Classification (using mean feature values):
+Predicted Class Index : 1
+Predicted Class Name  : benign
+Class Probabilities   : {'malignant': 0.1818, 'benign': 0.8182}

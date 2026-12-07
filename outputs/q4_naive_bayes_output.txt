@@ -1,0 +1,18 @@
+Olivetti Faces Dataset
+Image tensor shape : (400, 64, 64)
+Flattened data shape: (400, 4096)
+Number of classes  : 40
+
+Naive Bayes Classification Accuracy: 0.9125 (91.25%)
+
+Sample Test Predictions (first 10):
+Sample  1 -> Actual:  1, Predicted:  3
+Sample  2 -> Actual: 35, Predicted: 35
+Sample  3 -> Actual: 18, Predicted: 18
+Sample  4 -> Actual: 16, Predicted: 16
+Sample  5 -> Actual: 39, Predicted: 39
+Sample  6 -> Actual: 23, Predicted: 23
+Sample  7 -> Actual: 32, Predicted: 32
+Sample  8 -> Actual: 19, Predicted: 19
+Sample  9 -> Actual:  3, Predicted:  3
+Sample 10 -> Actual: 34, Predicted: 34

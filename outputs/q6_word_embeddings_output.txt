@@ -1,0 +1,24 @@
+Word Embedding Generation (Skip-Gram Neural Network)
+Documents count : 14
+Vocabulary size : 86
+Training pairs  : 368
+
+Epoch   1/400 | Loss: 4.5305
+Epoch 100/400 | Loss: 1.9225
+Epoch 200/400 | Loss: 1.9101
+Epoch 300/400 | Loss: 1.9059
+Epoch 400/400 | Loss: 1.9042
+
+Generated Word Embedding Vectors (first 8 dimensions shown):
+learning    : [-0.5946  0.2163 -0.5656 -0.6477 -0.1797  0.4806 -0.1124 -0.0231]
+neural      : [-0.3681 -0.6872  1.1071 -0.9747 -0.3595  1.5212 -0.1935  0.2739]
+regression  : [ 0.182   0.0432 -1.0868 -0.2126  0.775   0.5593  0.2673 -0.2685]
+clustering  : [ 0.406  -0.7893  0.0513  0.5499  0.4527 -1.6445  0.1852  1.0907]
+data        : [ 0.0138 -1.2871 -0.2483 -0.0498  0.8966 -1.1276 -0.0747 -0.1417]
+word        : [ 0.1646  0.7386 -0.2603 -0.2098 -1.4195  0.6416  1.7467 -0.2552]
+
+Most Similar Words (Cosine Similarity):
+learning     -> visualization (0.648), patterns (0.541), libraries (0.518), clusters (0.468)
+neural       -> weights (0.571), surrounding (0.510), dense (0.433), networks (0.386)
+regression   -> classification (0.595), polynomial (0.572), supervised (0.570), linear (0.562)
+data         -> cluster (0.463), support (0.440), models (0.440), hidden (0.419)
